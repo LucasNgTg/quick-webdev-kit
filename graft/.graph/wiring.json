@@ -1,0 +1,1777 @@
+{
+  "meta": {
+    "version": 1,
+    "nodeCount": 69,
+    "edgeCount": 127,
+    "languages": [
+      "javascript",
+      "jsx"
+    ],
+    "scopes": [
+      {
+        "prefix": "",
+        "label": "",
+        "markers": [
+          "package.json"
+        ]
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "id": "postcss.config.js",
+      "name": "postcss.config.js",
+      "kind": "file",
+      "path": "postcss.config.js",
+      "span": "L1-L7",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "190c877db466995bf1482f4a16abd06e04a89ede3119341e2a86ff96e1737b27",
+      "chars": 80,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/App.jsx",
+      "name": "App.jsx",
+      "kind": "file",
+      "path": "src/App.jsx",
+      "span": "L1-L78",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "d2013622e00a9848dbd7fbc335ef181e8cffc86e837af4f20ed5a9006250656a",
+      "chars": 3436,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/App.jsx#App",
+      "name": "App",
+      "kind": "function",
+      "path": "src/App.jsx",
+      "span": "L13-L77",
+      "signature": "function App()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "f9eaec601edfb693db8f656fc33c363ec12c27ebc8aac38cc3f0fcd19b34a8a8",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/App.jsx#App.handleSelectItem",
+      "name": "handleSelectItem",
+      "kind": "function",
+      "path": "src/App.jsx",
+      "span": "L21-L24",
+      "signature": "handleSelectItem = (item)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "29bfb7c8888b1c5687066a2ad39857a6d032bb78df679b94494072b7b47b7d7c",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/App.jsx#App.renderPage",
+      "name": "renderPage",
+      "kind": "function",
+      "path": "src/App.jsx",
+      "span": "L26-L51",
+      "signature": "renderPage = ()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "7d234a1c9372080da2bf6e09633e17f6efbc84ebd0a2f5166241698aa60e4f97",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/functional/Pagination.jsx",
+      "name": "Pagination.jsx",
+      "kind": "file",
+      "path": "src/components/functional/Pagination.jsx",
+      "span": "L1-L42",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "1f23796ab8be52e4e961ae285c348921cc6723ed6ffad6d8941caeaa168f4847",
+      "chars": 1412,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/functional/Pagination.jsx#Pagination",
+      "name": "Pagination",
+      "kind": "function",
+      "path": "src/components/functional/Pagination.jsx",
+      "span": "L3-L41",
+      "signature": "Pagination = ({ currentPage, totalPages, onPageChange })",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "ec5b0ae8efbd3527046e792e6577eeeff242af3bebd34317af8bc8a67df3a27f",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/functional/ResponsiveTable.jsx",
+      "name": "ResponsiveTable.jsx",
+      "kind": "file",
+      "path": "src/components/functional/ResponsiveTable.jsx",
+      "span": "L1-L41",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "06202793718a2ea087add3b6faabbabadd5c9bd806c2196ae3fce4bfdf5f32a7",
+      "chars": 1569,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/functional/ResponsiveTable.jsx#ResponsiveTable",
+      "name": "ResponsiveTable",
+      "kind": "function",
+      "path": "src/components/functional/ResponsiveTable.jsx",
+      "span": "L3-L40",
+      "signature": "ResponsiveTable = ({ columns = [], data = [], renderActions })",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "d63bc721147e80aed31ce18dcab9e568ce4f59012c7eff9013611f0981c537a9",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/functional/SearchBar.jsx",
+      "name": "SearchBar.jsx",
+      "kind": "file",
+      "path": "src/components/functional/SearchBar.jsx",
+      "span": "L1-L19",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "8a2768d1186a8200ce15d76c3672b695550e59c006cfa202bd48ddccb103191a",
+      "chars": 689,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/functional/SearchBar.jsx#SearchBar",
+      "name": "SearchBar",
+      "kind": "function",
+      "path": "src/components/functional/SearchBar.jsx",
+      "span": "L3-L18",
+      "signature": "SearchBar = ({ value, onChange, placeholder = 'Buscar...', onSubmit })",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "a74d22543b995e992e258814a9d42bb9e732c20deb5bc5d527fa578cd2b1bef7",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/layout/Footer.jsx",
+      "name": "Footer.jsx",
+      "kind": "file",
+      "path": "src/components/layout/Footer.jsx",
+      "span": "L1-L41",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "b49ecb0088b94eb101a4ca56065531b1c47cfc033bfacd11891790331aabf7fa",
+      "chars": 2148,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/layout/Footer.jsx#Footer",
+      "name": "Footer",
+      "kind": "function",
+      "path": "src/components/layout/Footer.jsx",
+      "span": "L4-L40",
+      "signature": "Footer = ({ onNavigate })",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "7b978599bcf73c77072ae0bdabdbf1140cf153ff413ec4fec8c80c699398e564",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/layout/Header.jsx",
+      "name": "Header.jsx",
+      "kind": "file",
+      "path": "src/components/layout/Header.jsx",
+      "span": "L1-L81",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "f8d08d63a310c650a68ab94849b0c1700f6447ff956fcc526ea71b72018347ca",
+      "chars": 2962,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/layout/Header.jsx#Header",
+      "name": "Header",
+      "kind": "function",
+      "path": "src/components/layout/Header.jsx",
+      "span": "L5-L80",
+      "signature": "Header = ({ onNavigate, isAuthenticated = false })",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "cfe302786a46973c0dec71a1b80a660809576c8f10e55dd5a0b194ba6a47824e",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/layout/SeoHead.jsx",
+      "name": "SeoHead.jsx",
+      "kind": "file",
+      "path": "src/components/layout/SeoHead.jsx",
+      "span": "L1-L27",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "596fe4c3161417f8cf2499970548b88ee4a155cbb2e869ebf9c122e316d903f9",
+      "chars": 930,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/layout/SeoHead.jsx#SeoHead",
+      "name": "SeoHead",
+      "kind": "function",
+      "path": "src/components/layout/SeoHead.jsx",
+      "span": "L4-L26",
+      "signature": "SeoHead = ({ title, description = APP_CONFIG.description })",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "0c20059e54ecea084f0ee754e7201a6aa50e1fb0e10cb2bfec94de1e39d72bd3",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/layout/SeoHead.jsx#SeoHead.setMeta",
+      "name": "setMeta",
+      "kind": "function",
+      "path": "src/components/layout/SeoHead.jsx",
+      "span": "L8-L16",
+      "signature": "setMeta = (attr, key, content)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "1704ae0b745d5155dc1cb4bdc9fb4c6a11c77bf7321a6a448a65fdb493ef4de2",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/layout/Sidebar.jsx",
+      "name": "Sidebar.jsx",
+      "kind": "file",
+      "path": "src/components/layout/Sidebar.jsx",
+      "span": "L1-L63",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "58d6371713343b55e5242da2afe841221c8c4827d5bf5fea26666074469ac10b",
+      "chars": 2409,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/layout/Sidebar.jsx#Sidebar",
+      "name": "Sidebar",
+      "kind": "function",
+      "path": "src/components/layout/Sidebar.jsx",
+      "span": "L4-L62",
+      "signature": "Sidebar = ({ activePage, onNavigate, isOpen, onClose })",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "0d5b19acd0cf9c1afc6f070eb833ff1c75a897be26764a0c59a439607c58ed85",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ui/Accordion.jsx",
+      "name": "Accordion.jsx",
+      "kind": "file",
+      "path": "src/components/ui/Accordion.jsx",
+      "span": "L1-L32",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "fd62e3f525a4ffb7fcd44ba34aa6c099c66944256985dcfbee3b337780ecfbfe",
+      "chars": 1110,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ui/Accordion.jsx#Accordion",
+      "name": "Accordion",
+      "kind": "function",
+      "path": "src/components/ui/Accordion.jsx",
+      "span": "L3-L31",
+      "signature": "Accordion = ({ items = [] })",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "a8637ed5f2577a33525b89b0739950a9fc865ea578539ad3486ef991c3912bd3",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ui/Button.jsx",
+      "name": "Button.jsx",
+      "kind": "file",
+      "path": "src/components/ui/Button.jsx",
+      "span": "L1-L29",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "4dba49ed25d807a42717e0264dbac3c619430655be80a794bf9f6b5465e4c1c2",
+      "chars": 790,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ui/Button.jsx#Button",
+      "name": "Button",
+      "kind": "function",
+      "path": "src/components/ui/Button.jsx",
+      "span": "L4-L28",
+      "signature": "Button = ({ children, variant = 'solid', icon, className = '', type = 'button', ...props })",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "1dd6b298518fedbe361586f04ff943745cbaa09c1038d9058b63408d680263b1",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ui/Cards.jsx",
+      "name": "Cards.jsx",
+      "kind": "file",
+      "path": "src/components/ui/Cards.jsx",
+      "span": "L1-L99",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "ee823ec0155b0ed6cb85a1433c071f3b58cd0b96b6af24b77ff1a2cc5b0309b7",
+      "chars": 4303,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ui/Cards.jsx#BarChartCard",
+      "name": "BarChartCard",
+      "kind": "function",
+      "path": "src/components/ui/Cards.jsx",
+      "span": "L47-L66",
+      "signature": "BarChartCard = ({ title, items = [{ label: 'Seg', value: 40 }, { label: 'Ter', value: 75 }, { label: 'Qua', value: 55 }, { label: 'Qui', value: 90 }, { label: 'Sex', value: 65 }] })",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "d78437e214ea442e3f4b4669766b92ffea000fd0df6ba9d5aab751bc14fc2a6d",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ui/Cards.jsx#LineChartCard",
+      "name": "LineChartCard",
+      "kind": "function",
+      "path": "src/components/ui/Cards.jsx",
+      "span": "L23-L45",
+      "signature": "LineChartCard = ({ title, data = [20, 45, 38, 65, 58, 90], labels = ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun'] })",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "0ce066036ee5dadaa28b788dda965be1f65a5efda40c4968d8a7f766bd50c2c7",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ui/Cards.jsx#PieChartCard",
+      "name": "PieChartCard",
+      "kind": "function",
+      "path": "src/components/ui/Cards.jsx",
+      "span": "L68-L98",
+      "signature": "PieChartCard = ({ title, slices = [{ label: 'Ativos', value: 60, color: '#2563EB' }, { label: 'Pendentes', value: 25, color: '#38BDF8' }, { label: 'Inativos', value: 15, color: '#CBD5E1' }] })",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "816f838b465691398eb2096df24685fc1a2ed5b2e856b9628257efb764fe7e84",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ui/Cards.jsx#StatCard",
+      "name": "StatCard",
+      "kind": "function",
+      "path": "src/components/ui/Cards.jsx",
+      "span": "L3-L21",
+      "signature": "StatCard = ({ title, value, trend, trendUp = true, icon })",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "01dfda65b60d06efe2885822c4cd10d8212ffc6774feef6fad58e8e5167f83ac",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ui/Checkbox.jsx",
+      "name": "Checkbox.jsx",
+      "kind": "file",
+      "path": "src/components/ui/Checkbox.jsx",
+      "span": "L1-L16",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "2a50d53bd935e9818e3a7743d944a4fec2e9cb829abb4d3e80369a015bd06465",
+      "chars": 523,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ui/Checkbox.jsx#Checkbox",
+      "name": "Checkbox",
+      "kind": "function",
+      "path": "src/components/ui/Checkbox.jsx",
+      "span": "L3-L15",
+      "signature": "Checkbox = ({ id, label, checked, onChange, required = false })",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "93e7d9aca32eccc1fef7631b900397dcf3c52f0629418c71755dfc137c676df3",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ui/ProgressBar.jsx",
+      "name": "ProgressBar.jsx",
+      "kind": "file",
+      "path": "src/components/ui/ProgressBar.jsx",
+      "span": "L1-L21",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "3cc91736655b93ef5e8b9e03247d13b5e80b7a6df0ecb6aa1ffefc6ed853cb01",
+      "chars": 700,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ui/ProgressBar.jsx#ProgressBar",
+      "name": "ProgressBar",
+      "kind": "function",
+      "path": "src/components/ui/ProgressBar.jsx",
+      "span": "L3-L20",
+      "signature": "ProgressBar = ({ progress = 65, label, indeterminate = false })",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "d48d23c8e30a08bf12604d730d31d986d5b5b316b5257c5a554fbaff84e98561",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ux/ConfirmModal.jsx",
+      "name": "ConfirmModal.jsx",
+      "kind": "file",
+      "path": "src/components/ux/ConfirmModal.jsx",
+      "span": "L1-L23",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "351724efe41fe9b31a5567056820ba70233ddc6efcea3ac1cf9c9c530782f0eb",
+      "chars": 953,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ux/ConfirmModal.jsx#ConfirmModal",
+      "name": "ConfirmModal",
+      "kind": "function",
+      "path": "src/components/ux/ConfirmModal.jsx",
+      "span": "L4-L22",
+      "signature": "ConfirmModal = ({ isOpen, title, message, onConfirm, onCancel, confirmText = 'Confirmar' })",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "334fa1a9343607a8457ba956884a77304be3e96bfa675d92d9f0f45fe51554fe",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ux/ToastContext.jsx",
+      "name": "ToastContext.jsx",
+      "kind": "file",
+      "path": "src/components/ux/ToastContext.jsx",
+      "span": "L1-L36",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "92fd2b82d951de797a25c07ce8513b415b84caf14e5c7a97b5744f1350e00527",
+      "chars": 1132,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ux/ToastContext.jsx#ToastProvider",
+      "name": "ToastProvider",
+      "kind": "function",
+      "path": "src/components/ux/ToastContext.jsx",
+      "span": "L5-L33",
+      "signature": "ToastProvider = ({ children })",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "02116d36c219ca24cca487c549cc07ec339fe997501c6fead971105fe3616e99",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ux/ToastContext.jsx#ToastProvider.addToast",
+      "name": "addToast",
+      "kind": "function",
+      "path": "src/components/ux/ToastContext.jsx",
+      "span": "L8-L12",
+      "signature": "addToast = (message, type = 'success')",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "fef1c35aa6a022176d2a72b4d991eaca54213f3a4f8ba3d5a6e9bf671672a037",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/components/ux/ToastContext.jsx#useToast",
+      "name": "useToast",
+      "kind": "function",
+      "path": "src/components/ux/ToastContext.jsx",
+      "span": "L35-L35",
+      "signature": "useToast = ()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "f0a27b3090c9c6ef915cc307892596fa66beec7586a14b9fca05d7f6e7a7e924",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/config/appConfig.js",
+      "name": "appConfig.js",
+      "kind": "file",
+      "path": "src/config/appConfig.js",
+      "span": "L1-L22",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "895c8e613f7e7fa70d6ddd8d6934d99418ac8315835eb9dff986ad04df40e91a",
+      "chars": 926,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/main.jsx",
+      "name": "main.jsx",
+      "kind": "file",
+      "path": "src/main.jsx",
+      "span": "L1-L11",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "acb24feb3540b5ee687f5a65bdbb81fe3644aa19da89256bc24b18d8ee010410",
+      "chars": 235,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/pages/AppPages.jsx",
+      "name": "AppPages.jsx",
+      "kind": "file",
+      "path": "src/pages/AppPages.jsx",
+      "span": "L1-L147",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "694c32b93fde53074cb496a52f55fe2ed15fa91e898abb4820c24be97869d164",
+      "chars": 6584,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/pages/AppPages.jsx#CrudManagementPage",
+      "name": "CrudManagementPage",
+      "kind": "function",
+      "path": "src/pages/AppPages.jsx",
+      "span": "L36-L109",
+      "signature": "CrudManagementPage = ()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "3f513652f201de35dd294a971f7aad374a855ee31cfd6b477aa8cee58e363a17",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/pages/AppPages.jsx#CrudManagementPage.confirmDelete",
+      "name": "confirmDelete",
+      "kind": "function",
+      "path": "src/pages/AppPages.jsx",
+      "span": "L67-L71",
+      "signature": "confirmDelete = ()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "23b38e7e77b83ad31a8a9ad9b7fbfbb76b24013abf3d35ccf596c99025bef8be",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/pages/AppPages.jsx#CrudManagementPage.handleSave",
+      "name": "handleSave",
+      "kind": "function",
+      "path": "src/pages/AppPages.jsx",
+      "span": "L47-L59",
+      "signature": "handleSave = (e)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "7805c72d130da39c65cf15d8f33b4f8826b411f13129b728657578443aa51d67",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/pages/AppPages.jsx#CrudManagementPage.startEdit",
+      "name": "startEdit",
+      "kind": "function",
+      "path": "src/pages/AppPages.jsx",
+      "span": "L61-L65",
+      "signature": "startEdit = (row)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "3368359916d7cb791e382baad3dd6bd87f47ae0a62df830cdea7471355555746",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/pages/AppPages.jsx#DashboardPage",
+      "name": "DashboardPage",
+      "kind": "function",
+      "path": "src/pages/AppPages.jsx",
+      "span": "L11-L34",
+      "signature": "DashboardPage = ()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "ccd8f7616edb8b550bfde4056b435689dda8e5beef1fd443105ee75d7e94bccd",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/pages/AppPages.jsx#SettingsPage",
+      "name": "SettingsPage",
+      "kind": "function",
+      "path": "src/pages/AppPages.jsx",
+      "span": "L111-L146",
+      "signature": "SettingsPage = ()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "f7df44d239b8eb93e8d53b20ec378001104f973a4a82b9c247224e3e584e4b05",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/pages/AuthPages.jsx",
+      "name": "AuthPages.jsx",
+      "kind": "file",
+      "path": "src/pages/AuthPages.jsx",
+      "span": "L1-L120",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "4105b337aa8fee500f35f2b0bfbbcec308d909c44171263495e5ee04e1a9164f",
+      "chars": 6266,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/pages/AuthPages.jsx#Login2FAPage",
+      "name": "Login2FAPage",
+      "kind": "function",
+      "path": "src/pages/AuthPages.jsx",
+      "span": "L48-L102",
+      "signature": "Login2FAPage = ({ onNavigate })",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "6a5cd97fd472043a56e5498d0b384782faa208f02bef5447c4cb08477f323c13",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/pages/AuthPages.jsx#Login2FAPage.handleCredentials",
+      "name": "handleCredentials",
+      "kind": "function",
+      "path": "src/pages/AuthPages.jsx",
+      "span": "L53-L57",
+      "signature": "handleCredentials = (e)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "8ed8a63def4bfcbc66698a433f38bdffdacf976023219a1e839a4fb19edd56c9",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/pages/AuthPages.jsx#Login2FAPage.handleVerify2FA",
+      "name": "handleVerify2FA",
+      "kind": "function",
+      "path": "src/pages/AuthPages.jsx",
+      "span": "L59-L63",
+      "signature": "handleVerify2FA = (e)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "b72c1655df1e2a5d978d8506cb782223b87f3e6c6da9a75d8460828f4346952a",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/pages/AuthPages.jsx#PasswordRecoveryPage",
+      "name": "PasswordRecoveryPage",
+      "kind": "function",
+      "path": "src/pages/AuthPages.jsx",
+      "span": "L104-L119",
+      "signature": "PasswordRecoveryPage = ({ onNavigate })",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "58c1ad1c6dea46f05f49909a63a58635656404721ccc4660713d5fd6684cf511",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/pages/AuthPages.jsx#RegisterPage",
+      "name": "RegisterPage",
+      "kind": "function",
+      "path": "src/pages/AuthPages.jsx",
+      "span": "L8-L46",
+      "signature": "RegisterPage = ({ onNavigate })",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "1040fc09c89ec6ab572de1c152f6e3d4cbf300149e3ba664b17cc3f87ac3912f",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/pages/AuthPages.jsx#RegisterPage.handleSubmit",
+      "name": "handleSubmit",
+      "kind": "function",
+      "path": "src/pages/AuthPages.jsx",
+      "span": "L12-L17",
+      "signature": "handleSubmit = (e)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "1c71ac3c511d36b73dca59bf181b9288072ccd3dfc189e4788532817cad2285f",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/pages/CatalogPages.jsx",
+      "name": "CatalogPages.jsx",
+      "kind": "file",
+      "path": "src/pages/CatalogPages.jsx",
+      "span": "L1-L149",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "fb6dfc2377fe1ff668b06e24dffc37deea1cf8427e160049d57d1741408ae248",
+      "chars": 7083,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/pages/CatalogPages.jsx#DirectoryPage",
+      "name": "DirectoryPage",
+      "kind": "function",
+      "path": "src/pages/CatalogPages.jsx",
+      "span": "L14-L55",
+      "signature": "DirectoryPage = ({ onSelectItem })",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "cdaab3f423a159a58674f99bc179ee12301bd6ac9ff59dd74eb319b2bedf292e",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/pages/CatalogPages.jsx#ItemDetailPage",
+      "name": "ItemDetailPage",
+      "kind": "function",
+      "path": "src/pages/CatalogPages.jsx",
+      "span": "L114-L148",
+      "signature": "ItemDetailPage = ({ item = MOCK_ITEMS[0], onBack, onSelectItem })",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "3406c0d2a0b3f85906244e6c081ae6f2788c85f83d43bf762ea7ba7a1ec037e5",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/pages/CatalogPages.jsx#SearchResultsPage",
+      "name": "SearchResultsPage",
+      "kind": "function",
+      "path": "src/pages/CatalogPages.jsx",
+      "span": "L57-L112",
+      "signature": "SearchResultsPage = ({ onSelectItem })",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "0ca3cf52925694795226d8fb3ace3831ceff5810c816aab62eb78786c0d178de",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/pages/ErrorPages.jsx",
+      "name": "ErrorPages.jsx",
+      "kind": "file",
+      "path": "src/pages/ErrorPages.jsx",
+      "span": "L1-L34",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "4dfac263fae432e2cb9dea5f729134592fe656cf71ab0fcd98522721a1550288",
+      "chars": 1685,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/pages/ErrorPages.jsx#ErrorPage",
+      "name": "ErrorPage",
+      "kind": "function",
+      "path": "src/pages/ErrorPages.jsx",
+      "span": "L5-L33",
+      "signature": "ErrorPage = ({ code = '404', onHome })",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "ca317c2532ca2ead9422d5ae3b3588d602e132394e822bdb30967f939bc05e75",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/pages/PublicPages.jsx",
+      "name": "PublicPages.jsx",
+      "kind": "file",
+      "path": "src/pages/PublicPages.jsx",
+      "span": "L1-L141",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "ad2822018b0d59397037fea42ab259f1e6ea80b30449cb52c79f288c73166a74",
+      "chars": 7534,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/pages/PublicPages.jsx#ContactPage",
+      "name": "ContactPage",
+      "kind": "function",
+      "path": "src/pages/PublicPages.jsx",
+      "span": "L89-L114",
+      "signature": "ContactPage = ()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "fcf7506ddb8c2f5d1aae7df4d4f9a4d2ef33ebe1197f9966fa3e9dc6dc33c010",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/pages/PublicPages.jsx#FaqPage",
+      "name": "FaqPage",
+      "kind": "function",
+      "path": "src/pages/PublicPages.jsx",
+      "span": "L72-L87",
+      "signature": "FaqPage = ()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "9621d4223c9abd7b759af0e0e57a8812ab9ee3196df3c2858062683d218d51ef",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/pages/PublicPages.jsx#HelpCenterPage",
+      "name": "HelpCenterPage",
+      "kind": "function",
+      "path": "src/pages/PublicPages.jsx",
+      "span": "L116-L140",
+      "signature": "HelpCenterPage = ()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "8ad72ded3ff1002d9ae70653835c532588f7eb1e5f2691715d9393afcb858d6b",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/pages/PublicPages.jsx#LandingPage",
+      "name": "LandingPage",
+      "kind": "function",
+      "path": "src/pages/PublicPages.jsx",
+      "span": "L8-L45",
+      "signature": "LandingPage = ({ onNavigate })",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "2ee05b4b9d623586a6b1a4e7101baa747b4a817a9b26dc23b6007d80e40bd07b",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "src/pages/PublicPages.jsx#LegalPage",
+      "name": "LegalPage",
+      "kind": "function",
+      "path": "src/pages/PublicPages.jsx",
+      "span": "L47-L70",
+      "signature": "LegalPage = ({ type = 'terms' })",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "18a951f68c1cb86dd4ad8f58e1edf3db9a471f651ddb0d958b108492d70ec089",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "tailwind.config.js",
+      "name": "tailwind.config.js",
+      "kind": "file",
+      "path": "tailwind.config.js",
+      "span": "L1-L12",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "2248bf828c19499e4a34a9d6696bc862cd53989239b7b4a61a76eef20bfacb79",
+      "chars": 182,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "vite.config.js",
+      "name": "vite.config.js",
+      "kind": "file",
+      "path": "vite.config.js",
+      "span": "L1-L7",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "6dc0ce25c4170ac9fbadb4dbd19ca5c2ceb57b9c5efc5090b82e2923f53dd679",
+      "chars": 133,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "src/App.jsx",
+      "target": "src/App.jsx#App",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.jsx",
+      "target": "react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.jsx",
+      "target": "src/components/layout/Footer.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.jsx",
+      "target": "src/components/layout/Header.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.jsx",
+      "target": "src/components/layout/Sidebar.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.jsx",
+      "target": "src/components/ux/ToastContext.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.jsx",
+      "target": "src/pages/AppPages.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.jsx",
+      "target": "src/pages/AuthPages.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.jsx",
+      "target": "src/pages/CatalogPages.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.jsx",
+      "target": "src/pages/ErrorPages.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.jsx",
+      "target": "src/pages/PublicPages.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.jsx#App",
+      "target": "src/App.jsx#App.renderPage",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.jsx#App",
+      "target": "src/App.jsx#App.handleSelectItem",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/App.jsx#App",
+      "target": "src/App.jsx#App.renderPage",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/functional/Pagination.jsx",
+      "target": "src/components/functional/Pagination.jsx#Pagination",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/functional/Pagination.jsx",
+      "target": "react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/functional/ResponsiveTable.jsx",
+      "target": "src/components/functional/ResponsiveTable.jsx#ResponsiveTable",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/functional/ResponsiveTable.jsx",
+      "target": "react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/functional/SearchBar.jsx",
+      "target": "src/components/functional/SearchBar.jsx#SearchBar",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/functional/SearchBar.jsx",
+      "target": "react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/layout/Footer.jsx",
+      "target": "src/components/layout/Footer.jsx#Footer",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/layout/Footer.jsx",
+      "target": "react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/layout/Footer.jsx",
+      "target": "src/config/appConfig.js",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/layout/Header.jsx",
+      "target": "src/components/layout/Header.jsx#Header",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/layout/Header.jsx",
+      "target": "react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/layout/Header.jsx",
+      "target": "src/components/ui/Button.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/layout/Header.jsx",
+      "target": "src/config/appConfig.js",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/layout/SeoHead.jsx",
+      "target": "src/components/layout/SeoHead.jsx#SeoHead",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/layout/SeoHead.jsx",
+      "target": "react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/layout/SeoHead.jsx",
+      "target": "src/config/appConfig.js",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/layout/SeoHead.jsx#SeoHead",
+      "target": "src/components/layout/SeoHead.jsx#SeoHead.setMeta",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/layout/SeoHead.jsx#SeoHead",
+      "target": "src/components/layout/SeoHead.jsx#SeoHead.setMeta",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/layout/Sidebar.jsx",
+      "target": "src/components/layout/Sidebar.jsx#Sidebar",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/layout/Sidebar.jsx",
+      "target": "react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/layout/Sidebar.jsx",
+      "target": "src/config/appConfig.js",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ui/Accordion.jsx",
+      "target": "src/components/ui/Accordion.jsx#Accordion",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ui/Accordion.jsx",
+      "target": "react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ui/Button.jsx",
+      "target": "src/components/ui/Button.jsx#Button",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ui/Button.jsx",
+      "target": "react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ui/Button.jsx",
+      "target": "src/config/appConfig.js",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ui/Cards.jsx",
+      "target": "src/components/ui/Cards.jsx#BarChartCard",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ui/Cards.jsx",
+      "target": "src/components/ui/Cards.jsx#LineChartCard",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ui/Cards.jsx",
+      "target": "src/components/ui/Cards.jsx#PieChartCard",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ui/Cards.jsx",
+      "target": "src/components/ui/Cards.jsx#StatCard",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ui/Cards.jsx",
+      "target": "react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ui/Checkbox.jsx",
+      "target": "src/components/ui/Checkbox.jsx#Checkbox",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ui/Checkbox.jsx",
+      "target": "react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ui/ProgressBar.jsx",
+      "target": "src/components/ui/ProgressBar.jsx#ProgressBar",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ui/ProgressBar.jsx",
+      "target": "react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ux/ConfirmModal.jsx",
+      "target": "src/components/ux/ConfirmModal.jsx#ConfirmModal",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ux/ConfirmModal.jsx",
+      "target": "react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ux/ConfirmModal.jsx",
+      "target": "src/components/ui/Button.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ux/ToastContext.jsx",
+      "target": "src/components/ux/ToastContext.jsx#ToastProvider",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ux/ToastContext.jsx",
+      "target": "src/components/ux/ToastContext.jsx#useToast",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ux/ToastContext.jsx",
+      "target": "react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/components/ux/ToastContext.jsx#ToastProvider",
+      "target": "src/components/ux/ToastContext.jsx#ToastProvider.addToast",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/main.jsx",
+      "target": "./index.css",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/main.jsx",
+      "target": "react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/main.jsx",
+      "target": "react-dom/client",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/main.jsx",
+      "target": "src/App.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/AppPages.jsx",
+      "target": "src/pages/AppPages.jsx#CrudManagementPage",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/AppPages.jsx",
+      "target": "src/pages/AppPages.jsx#DashboardPage",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/AppPages.jsx",
+      "target": "src/pages/AppPages.jsx#SettingsPage",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/AppPages.jsx",
+      "target": "react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/AppPages.jsx",
+      "target": "src/components/functional/ResponsiveTable.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/AppPages.jsx",
+      "target": "src/components/layout/SeoHead.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/AppPages.jsx",
+      "target": "src/components/ui/Button.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/AppPages.jsx",
+      "target": "src/components/ui/Cards.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/AppPages.jsx",
+      "target": "src/components/ui/Checkbox.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/AppPages.jsx",
+      "target": "src/components/ui/ProgressBar.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/AppPages.jsx",
+      "target": "src/components/ux/ConfirmModal.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/AppPages.jsx",
+      "target": "src/components/ux/ToastContext.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/AppPages.jsx#CrudManagementPage",
+      "target": "src/components/ux/ToastContext.jsx#useToast",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "src/pages/AppPages.jsx#CrudManagementPage",
+      "target": "src/pages/AppPages.jsx#CrudManagementPage.startEdit",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/AppPages.jsx#CrudManagementPage",
+      "target": "src/pages/AppPages.jsx#CrudManagementPage.confirmDelete",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/AppPages.jsx#CrudManagementPage",
+      "target": "src/pages/AppPages.jsx#CrudManagementPage.handleSave",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/AppPages.jsx#CrudManagementPage",
+      "target": "src/pages/AppPages.jsx#CrudManagementPage.startEdit",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/AppPages.jsx#CrudManagementPage.confirmDelete",
+      "target": "src/components/ux/ToastContext.jsx#ToastProvider.addToast",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "src/pages/AppPages.jsx#CrudManagementPage.handleSave",
+      "target": "src/components/ux/ToastContext.jsx#ToastProvider.addToast",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "src/pages/AppPages.jsx#SettingsPage",
+      "target": "src/components/ux/ToastContext.jsx#ToastProvider.addToast",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "src/pages/AppPages.jsx#SettingsPage",
+      "target": "src/components/ux/ToastContext.jsx#useToast",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "src/pages/AuthPages.jsx",
+      "target": "src/pages/AuthPages.jsx#Login2FAPage",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/AuthPages.jsx",
+      "target": "src/pages/AuthPages.jsx#PasswordRecoveryPage",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/AuthPages.jsx",
+      "target": "src/pages/AuthPages.jsx#RegisterPage",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/AuthPages.jsx",
+      "target": "react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/AuthPages.jsx",
+      "target": "src/components/layout/SeoHead.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/AuthPages.jsx",
+      "target": "src/components/ui/Button.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/AuthPages.jsx",
+      "target": "src/components/ui/Checkbox.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/AuthPages.jsx",
+      "target": "src/components/ux/ToastContext.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/AuthPages.jsx",
+      "target": "src/config/appConfig.js",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/AuthPages.jsx#Login2FAPage",
+      "target": "src/components/ux/ToastContext.jsx#useToast",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "src/pages/AuthPages.jsx#Login2FAPage",
+      "target": "src/pages/AuthPages.jsx#Login2FAPage.handleCredentials",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/AuthPages.jsx#Login2FAPage",
+      "target": "src/pages/AuthPages.jsx#Login2FAPage.handleVerify2FA",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/AuthPages.jsx#Login2FAPage.handleCredentials",
+      "target": "src/components/ux/ToastContext.jsx#ToastProvider.addToast",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "src/pages/AuthPages.jsx#Login2FAPage.handleVerify2FA",
+      "target": "src/components/ux/ToastContext.jsx#ToastProvider.addToast",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "src/pages/AuthPages.jsx#PasswordRecoveryPage",
+      "target": "src/components/ux/ToastContext.jsx#ToastProvider.addToast",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "src/pages/AuthPages.jsx#PasswordRecoveryPage",
+      "target": "src/components/ux/ToastContext.jsx#useToast",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "src/pages/AuthPages.jsx#RegisterPage",
+      "target": "src/components/ux/ToastContext.jsx#useToast",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "src/pages/AuthPages.jsx#RegisterPage",
+      "target": "src/pages/AuthPages.jsx#RegisterPage.handleSubmit",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/AuthPages.jsx#RegisterPage.handleSubmit",
+      "target": "src/components/ux/ToastContext.jsx#ToastProvider.addToast",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "src/pages/CatalogPages.jsx",
+      "target": "src/pages/CatalogPages.jsx#DirectoryPage",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/CatalogPages.jsx",
+      "target": "src/pages/CatalogPages.jsx#ItemDetailPage",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/CatalogPages.jsx",
+      "target": "src/pages/CatalogPages.jsx#SearchResultsPage",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/CatalogPages.jsx",
+      "target": "react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/CatalogPages.jsx",
+      "target": "src/components/functional/Pagination.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/CatalogPages.jsx",
+      "target": "src/components/functional/SearchBar.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/CatalogPages.jsx",
+      "target": "src/components/layout/SeoHead.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/CatalogPages.jsx",
+      "target": "src/components/ui/Button.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/ErrorPages.jsx",
+      "target": "src/pages/ErrorPages.jsx#ErrorPage",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/ErrorPages.jsx",
+      "target": "react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/ErrorPages.jsx",
+      "target": "src/components/layout/SeoHead.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/ErrorPages.jsx",
+      "target": "src/components/ui/Button.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/PublicPages.jsx",
+      "target": "src/pages/PublicPages.jsx#ContactPage",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/PublicPages.jsx",
+      "target": "src/pages/PublicPages.jsx#FaqPage",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/PublicPages.jsx",
+      "target": "src/pages/PublicPages.jsx#HelpCenterPage",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/PublicPages.jsx",
+      "target": "src/pages/PublicPages.jsx#LandingPage",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/PublicPages.jsx",
+      "target": "src/pages/PublicPages.jsx#LegalPage",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/PublicPages.jsx",
+      "target": "react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/PublicPages.jsx",
+      "target": "src/components/layout/SeoHead.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/PublicPages.jsx",
+      "target": "src/components/ui/Accordion.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/PublicPages.jsx",
+      "target": "src/components/ui/Button.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/PublicPages.jsx",
+      "target": "src/components/ux/ToastContext.jsx",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/PublicPages.jsx",
+      "target": "src/config/appConfig.js",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "src/pages/PublicPages.jsx#ContactPage",
+      "target": "src/components/ux/ToastContext.jsx#ToastProvider.addToast",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "src/pages/PublicPages.jsx#ContactPage",
+      "target": "src/components/ux/ToastContext.jsx#useToast",
+      "relation": "calls",
+      "confidence": "inferred"
+    },
+    {
+      "source": "vite.config.js",
+      "target": "@vitejs/plugin-react",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "vite.config.js",
+      "target": "vite",
+      "relation": "imports",
+      "confidence": "extracted"
+    }
+  ]
+}

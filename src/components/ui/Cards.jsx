@@ -40,7 +40,7 @@ export const LineChartCard = ({ title, data = [20, 45, 38, 65, 58, 90], labels =
           return (
             <g key={i}>
               <circle cx={cx} cy={cy} r="4" fill={themeConfig.accentColorHex} />
-              <text x={cx} y="128" textAnchor="middle" className={`text-[10px] ${themeConfig.secondaryTextLight}`}>{labels[i]}</text>
+              <text x={cx} y="128" textAnchor="middle" className={`text-[10px] fill-[var(--color-text-light)]`}>{labels[i]}</text>
             </g>
           );
         })}
@@ -60,7 +60,7 @@ export const BarChartCard = ({ title, items = [{ label: 'Seg', value: 40 }, { la
           <div key={i} className="flex-1 flex flex-col items-center gap-2 h-full justify-end">
             <span className={`text-xs font-medium ${themeConfig.secondaryText}`}>{item.value}</span>
             <div 
-              className={`w-full max-w-[36px] ${themeConfig.primaryBgLight.replace('bg-', 'bg-')} ${themeConfig.primary.split(' ')[0]} rounded-t-md transition-all`}
+              className={`w-full max-w-[36px] ${themeConfig.primary.split(' ')[0]} rounded-t-md transition-all`}
               style={{ height: `${(item.value / max) * 100}%` }}
             />
             <span className={`text-xs ${themeConfig.secondaryTextLight}`}>{item.label}</span>
@@ -83,7 +83,7 @@ export const PieChartCard = ({ title, slices = [{ label: 'Ativos', value: 60, co
   return (
     <article className={`${themeConfig.surfaceBg} p-5 rounded-xl border ${themeConfig.secondaryBorder} shadow-sm`}>
       <h3 className={`text-base font-semibold ${themeConfig.secondaryTextDark} mb-4`}>{title}</h3>
-      <div className="flex flex-col sm:flex-row items-center justify-around gap-6 h-44">
+      <div className="flex flex-row items-center justify-around gap-6 h-44">
         <div 
           className="w-32 h-32 rounded-full shrink-0" 
           style={{ background: `conic-gradient(${gradient})` }}

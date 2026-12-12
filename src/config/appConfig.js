@@ -1,4 +1,4 @@
-import colors from 'tailwindcss/colors';
+import { PALETTE_PRESETS } from "./palettePresets";
 
 export const APP_CONFIG = {
   projectName: "NexusHack",
@@ -11,68 +11,5 @@ export const APP_CONFIG = {
     phone: "+55 (11) 99999-9999",
     address: "Av. Paulista, 1000 - São Paulo, SP",
   },
-  themes: {
-    light: {
-      vars: {
-        "--color-primary": colors.green[600],
-        "--color-primary-hover": colors.green[700],
-        "--color-primary-soft": colors.green[50],
-        "--color-surface": "#FFFFFF",
-        "--color-bg": colors.slate[50],
-      },
-      primary: "bg-[var(--color-primary)] hover:bg-[var(--color-primary-hover)] text-[var(--color-surface)] border-[var(--color-primary)]",
-      primaryOutline: "bg-transparent hover:bg-[var(--color-primary-soft)] text-[var(--color-primary)] border-[var(--color-primary)]",
-      primaryText: "text-[var(--color-primary)]",
-      primaryBorder: "border-[var(--color-primary)]",
-      primaryRingOffset: "focus:ring-2 focus:ring-[var(--color-primary-soft)]0/20",
-      primaryBgLight: "bg-[var(--color-primary-soft)]",
-      secondary: "bg-slate-800 hover:bg-slate-900 text-[var(--color-surface)]",
-      secondaryStatic: "bg-slate-900 text-slate-300",
-      secondaryText: "text-slate-600",
-      secondaryTextLight: "text-slate-400",
-      secondaryTextDark: "text-slate-800",
-      secondaryTextHeading: "text-slate-900",
-      secondaryBg: "bg-[var(--color-bg)]",
-      secondaryBorder: "border-slate-200",
-      error: "bg-red-600 hover:bg-red-700 text-[var(--color-surface)]",
-      errorText: "text-red-600",
-      errorBgLight: "bg-red-50",
-      errorBorder: "border-red-600",
-      secondaryBg: "bg-[var(--color-bg)]",
-      surfaceBg: "bg-[var(--color-surface)]",
-      inputBg: "bg-[var(--color-surface)] text-slate-900",
-      secondaryBorder: "border-slate-200",
-    },
-    dark: {
-      vars: {
-        "--color-primary": colors.green[500],
-        "--color-primary-hover": colors.green[600],
-        "--color-primary-soft": "rgba(34, 197, 94, 0.15)",
-        "--color-surface": colors.slate[900],
-        "--color-bg": colors.slate[950],
-      },
-      primary: "bg-[var(--color-primary)] hover:bg-[var(--color-primary-hover)] text-white border-[var(--color-primary)]",
-      primaryOutline: "bg-transparent hover:bg-[var(--color-primary-soft)] text-green-400 border-[var(--color-primary)]",
-      primaryText: "text-green-400",
-      primaryBorder: "border-[var(--color-primary)]",
-      primaryRingOffset: "focus:ring-2 focus:ring-green-400/20",
-      primaryBgLight: "bg-[var(--color-primary-soft)]",
-      secondary: "bg-slate-700 hover:bg-slate-600 text-white",
-      secondaryStatic: "bg-black text-slate-400",
-      secondaryText: "text-slate-400",
-      secondaryTextLight: "text-slate-500",
-      secondaryTextDark: "text-slate-200",
-      secondaryTextHeading: "text-white",
-      secondaryBg: "bg-[var(--color-bg)]",
-      secondaryBorder: "border-slate-800",
-      error: "bg-red-500 hover:bg-red-600 text-white",
-      errorText: "text-red-400",
-      errorBgLight: "bg-red-900/30",
-      errorBorder: "border-red-500",
-      secondaryBg: "bg-[var(--color-bg)]",
-      surfaceBg: "bg-[var(--color-surface)]",
-      inputBg: "bg-slate-800 text-slate-100",
-      secondaryBorder: "border-slate-800",
-    }
-  }
+  themes: PALETTE_PRESETS.corporateTrust
 };

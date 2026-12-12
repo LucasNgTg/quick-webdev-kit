@@ -11,7 +11,7 @@ export const ProgressBar = ({ progress = 65, label, indeterminate = false }) => 
           {!indeterminate && <span>{progress}%</span>}
         </div>
       )}
-      <div className={`w-full h-2.5 ${themeConfig.secondaryBorder} bg-slate-200 rounded-full overflow-hidden`}>
+      <div className={`w-full h-2.5 ${themeConfig.secondaryBorder} ${themeConfig.inputBg} rounded-full overflow-hidden`}>
         <div
           className={`h-full ${themeConfig.primary.split(' ')[0]} rounded-full transition-all duration-300 ${
             indeterminate ? 'w-1/3 animate-pulse' : ''

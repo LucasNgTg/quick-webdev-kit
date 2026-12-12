@@ -32,7 +32,7 @@ export const Header = ({ onNavigate, isAuthenticated = false }) => {
             <button
               key={link.page}
               onClick={() => onNavigate(link.page)}
-              className={`text-sm font-medium ${themeConfig.secondaryText} hover:${themeConfig.primaryText} transition`}
+              className={`text-sm font-medium ${themeConfig.secondaryText} ${themeConfig.primaryHoverText} transition`}
             >
               {link.label}
             </button>

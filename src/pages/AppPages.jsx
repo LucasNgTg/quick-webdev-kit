@@ -21,14 +21,14 @@ export const DashboardPage = () => {
         </div>
       </div>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div className="grid grid-cols-[repeat(auto-fill,minmax(200px,1fr))] gap-4">
         <StatCard title="Usuários Ativos" value="1.284" trend="12%" trendUp icon="fa-solid fa-users" />
         <StatCard title="Receita Mensal" value="R$ 42.500" trend="8.4%" trendUp icon="fa-solid fa-dollar-sign" />
         <StatCard title="Chamados Abertos" value="14" trend="3%" trendUp={false} icon="fa-solid fa-headset" />
         <StatCard title="Taxa de Conversão" value="4.6%" trend="1.2%" trendUp icon="fa-solid fa-chart-simple" />
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <div className="grid grid-cols-[repeat(auto-fill,minmax(300px,1fr))] gap-6">
         <LineChartCard title="Crescimento Semestral" />
         <BarChartCard title="Atividade Semanal" />
         <PieChartCard title="Distribuição de Status" />
@@ -81,8 +81,8 @@ export const CrudManagementPage = () => {
       <h1 className={`text-2xl font-bold ${themeConfig.secondaryTextHeading}`}>Gerenciamento de Registros</h1>
 
       <form onSubmit={handleSave} className={`${themeConfig.surfaceBg} p-5 rounded-xl border ${themeConfig.secondaryBorder} flex flex-col sm:flex-row gap-3`}>
-        <input required value={nameInput} onChange={e => setNameInput(e.target.value)} placeholder="Nome do registro" className={`flex-1 p-2 border ${themeConfig.secondaryBorder} rounded-lg text-sm`} />
-        <input required value={ownerInput} onChange={e => setOwnerInput(e.target.value)} placeholder="Responsável" className={`flex-1 p-2 border ${themeConfig.secondaryBorder} rounded-lg text-sm`} />
+        <input required value={nameInput} onChange={e => setNameInput(e.target.value)} placeholder="Nome do registro" className={`flex-1 p-2 border ${themeConfig.secondaryBorder} ${themeConfig.inputBg} rounded-lg text-sm`} />
+        <input required value={ownerInput} onChange={e => setOwnerInput(e.target.value)} placeholder="Responsável" className={`flex-1 p-2 border ${themeConfig.secondaryBorder} ${themeConfig.inputBg} rounded-lg text-sm`} />
         <Button type="submit" icon="fa-solid fa-plus">{editing ? 'Atualizar' : 'Adicionar'}</Button>
         {editing && <Button variant="outline" onClick={() => { setEditing(null); setNameInput(''); setOwnerInput(''); }}>Cancelar</Button>}
       </form>
@@ -141,7 +141,7 @@ export const SettingsPage = () => {
           <h2 className={`font-semibold ${themeConfig.secondaryTextDark} border-b ${themeConfig.secondaryBorder} pb-2`}>Integrações e Parâmetros</h2>
           <div>
             <label className={`block text-xs font-medium ${themeConfig.secondaryTextLight} mb-1`}>URL de Webhook</label>
-            <input value={prefs.apiWebhook} onChange={e => setPrefs({...prefs, apiWebhook: e.target.value})} className={`w-full p-2.5 border ${themeConfig.secondaryBorder} rounded-lg text-sm font-mono`} />
+            <input value={prefs.apiWebhook} onChange={e => setPrefs({...prefs, apiWebhook: e.target.value})} className={`w-full p-2.5 border ${themeConfig.secondaryBorder} ${themeConfig.inputBg} rounded-lg text-sm font-mono`} />
           </div>
         </section>
 

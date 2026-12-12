@@ -103,7 +103,7 @@ export const RegisterPage = ({ onNavigate }) => {
           Já possui conta?{" "}
           <button
             onClick={() => onNavigate("login")}
-            className={`${themeConfig.primaryText} font-medium`}
+            className={`${themeConfig.primaryText} font-medium hover:underline`}
           >
             Fazer Login
           </button>
@@ -165,7 +165,7 @@ export const Login2FAPage = ({ onNavigate }) => {
               <button
                 type="button"
                 onClick={() => onNavigate("recovery")}
-                className={`text-xs ${themeConfig.primaryText}`}
+                className={`text-xs ${themeConfig.primaryText} hover:underline`}
               >
                 Esqueceu a senha?
               </button>

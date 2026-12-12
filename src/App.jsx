@@ -10,6 +10,7 @@ import { LandingPage, LegalPage, FaqPage, ContactPage, HelpCenterPage } from './
 import { DirectoryPage, SearchResultsPage, ItemDetailPage } from './pages/CatalogPages';
 import { DashboardPage, CrudManagementPage, SettingsPage } from './pages/AppPages';
 import { ErrorPage } from './pages/ErrorPages';
+import { useTheme } from './components/ux/ThemeContext';
 
 export default function App() {
   const [page, setPage] = useState('landing');
@@ -65,20 +66,28 @@ export default function App() {
 }
 
 // Layout components for brevity and clarity within App.jsx
-const AdminLayout = ({ page, setPage, sidebarOpen, setSidebarOpen, renderPage }) => (
-  <div className={`min-h-screen flex ${themeConfig.secondaryBg}`}>
-    <Sidebar activePage={page} onNavigate={setPage} isOpen={sidebarOpen} onClose={() => setSidebarOpen(false)} />
-    <div className="flex-1 flex flex-col min-w-0">
-      <header className={`h-16 ${themeConfig.surfaceBg} border-b border-slate-200 px-4 flex items-center justify-between lg:justify-end`}>
-        <button onClick={() => setSidebarOpen(true)} className={`lg:hidden p-2 text-slate-600`} aria-label="Abrir Menu">
-          <i className="fa-solid fa-bars text-xl"></i>
-        </button>
-        <span className={`text-sm text-slate-500`}>Área Administrativa</span>
-      </header>
-      <main className="flex-1 p-4 md:p-8">{renderPage()}</main>
+const AdminLayout = ({ page, setPage, sidebarOpen, setSidebarOpen, renderPage }) => {
+  const { themeConfig } = useTheme();
+  return (
+    <div className={`min-h-screen flex ${themeConfig.secondaryBg}`}>
+      <Sidebar
+        activePage={page}
+        onNavigate={setPage}
+        isOpen={sidebarOpen}
+        onClose={() => setSidebarOpen(false)}
+      />
+      <div className="flex-1 flex flex-col min-w-0">
+        <header className={`h-16 ${themeConfig.surfaceBg} border-b ${themeConfig.secondaryBorder} px-4 flex items-center justify-between md:justify-end`}>
+          <button onClick={() => setSidebarOpen(true)} className={`md:hidden p-2 ${themeConfig.secondaryText}`} aria-label="Abrir Menu">
+            <i className="fa-solid fa-bars text-xl"></i>
+          </button>
+          <span className={`text-sm ${themeConfig.secondaryTextLight}`}>Área Administrativa</span>
+        </header>
+        <main className="flex-1 p-4 md:p-8">{renderPage()}</main>
+      </div>
     </div>
-  </div>
-);
+  );
+};
 
 const PublicLayout = ({ onNavigate, renderPage }) => (
   <div className="min-h-screen flex flex-col">

@@ -15,22 +15,30 @@ export const Sidebar = ({ activePage, onNavigate, isOpen, onClose }) => {
   return (
     <>
       {isOpen && (
-        <div className="fixed inset-0 bg-black/40 z-40 lg:hidden" onClick={onClose} />
+        <div className="fixed inset-0 bg-black/40 z-40 md:hidden" onClick={onClose} />
       )}
       <aside 
         aria-label="Menu Lateral"
-        className={`fixed lg:static inset-y-0 left-0 z-50 w-64 ${themeConfig.secondary} flex flex-col transition-transform duration-200 ${
-          isOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'
-        }`}
-      >
-        <div className={`h-16 flex items-center justify-between px-6 border-b ${themeConfig.secondaryBorder}`}>
-          <img src={APP_CONFIG.logoUrl} alt={APP_CONFIG.projectName} className="h-8 object-contain" />
-          <button onClick={onClose} className={`lg:hidden ${themeConfig.secondaryTextLight}`}>
-            <i className="fa-solid fa-xmark"></i>
+        className={`fixed md:sticky top-0 left-0 z-50 w-64 h-screen shrink-0 ${themeConfig.secondaryStatic} border-r ${themeConfig.secondaryBorder} flex flex-col transition-transform duration-200 ${
+          isOpen ? 'translate-x-0' : '-translate-x-full md:translate-x-0'
+        }`}>
+        <div className={`h-16 shrink-0 flex items-center justify-between gap-3 px-6 border-b ${themeConfig.secondaryBorder}`}>
+          <img
+            src={APP_CONFIG.logoUrl}
+            alt={APP_CONFIG.projectName}
+            className="h-8 max-w-[160px] object-contain"
+          />
+          <button
+            type="button"
+            onClick={onClose}
+            aria-label="Fechar Menu"
+            className={`md:hidden shrink-0 p-2 rounded-lg ${themeConfig.secondaryTextLight} hover:text-white transition`}
+          >
+            <i className="fa-solid fa-xmark text-lg"></i>
           </button>
         </div>
 
-        <nav className="flex-1 px-4 py-6 space-y-1">
+        <nav className="flex-1 overflow-y-auto px-4 py-6 space-y-1">
           {menuItems.map((item) => {
             const active = activePage === item.id;
             return (

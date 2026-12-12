@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { SeoHead } from '../components/layout/SeoHead';
 import { SearchBar } from '../components/functional/SearchBar';
 import { Pagination } from '../components/functional/Pagination';
@@ -62,17 +62,36 @@ export const SearchResultsPage = ({ onSelectItem }) => {
   const [categoryFilter, setCategoryFilter] = useState('');
   const [page, setPage] = useState(1);
 
+  const ITEMS_PER_PAGE = 5; // Altere conforme a quantidade desejada por página
+
   const results = MOCK_ITEMS.filter(item => 
     item.title.toLowerCase().includes(query.toLowerCase()) &&
     (categoryFilter === '' || item.category === categoryFilter)
   );
 
+  // Calcula o total de páginas dinamicamente (mínimo de 1 página)
+  const totalPages = Math.max(1, Math.ceil(results.length / ITEMS_PER_PAGE));
+
+  // Volta para a página 1 sempre que os filtros ou o termo de busca mudarem
+  useEffect(() => {
+    setPage(1);
+  }, [query, categoryFilter]);
+
+  // Fatia os resultados apenas para a página atual
+  const paginatedResults = results.slice(
+    (page - 1) * ITEMS_PER_PAGE,
+    page * ITEMS_PER_PAGE
+  );
+
   return (
     <main className="container mx-auto px-4 py-10">
       <SeoHead title="Resultados de Busca" />
-      <h1 className={`text-2xl font-bold ${themeConfig.secondaryTextHeading} mb-6`}>Resultados de Busca</h1>
+      <h1 className={`text-2xl font-bold ${themeConfig.secondaryTextHeading} mb-6`}>
+        Resultados de Busca ({results.length})
+      </h1>
       
-      <div className="grid grid-cols-[repeat(auto-fill,minmax(300px,1fr))] gap-8">
+      <div className="grid grid-cols-1 lg:grid-cols-4 gap-8">
+        {/* Filtros */}
         <aside className={`${themeConfig.surfaceBg} p-5 rounded-xl border ${themeConfig.secondaryBorder} h-fit space-y-4`}>
           <h2 className={`font-semibold ${themeConfig.secondaryTextDark}`}>Filtros</h2>
           <div>
@@ -80,7 +99,7 @@ export const SearchResultsPage = ({ onSelectItem }) => {
             <select 
               value={categoryFilter} 
               onChange={(e) => setCategoryFilter(e.target.value)}
-              className={`w-full p-2 border ${themeConfig.secondaryBorder} rounded-lg text-sm`}
+              className={`w-full p-2 border ${themeConfig.secondaryBorder} ${themeConfig.inputBg} rounded-lg text-sm`}
             >
               <option value="">Todas</option>
               <option value="Automação">Automação</option>
@@ -93,21 +112,33 @@ export const SearchResultsPage = ({ onSelectItem }) => {
           </Button>
         </aside>
 
+        {/* Lista + Paginação */}
         <section className="lg:col-span-3 space-y-4">
           <SearchBar value={query} onChange={setQuery} placeholder="Pesquisar por palavra-chave..." />
-          <div className="space-y-3">
-            {results.map(item => (
-              <article key={item.id} className={`${themeConfig.surfaceBg} p-5 rounded-xl border ${themeConfig.secondaryBorder} flex flex-col sm:flex-row sm:items-center justify-between gap-4`}>
-                <div>
-                  <span className={`text-xs ${themeConfig.primaryText} font-semibold`}>{item.category}</span>
-                  <h3 className={`text-lg font-bold ${themeConfig.secondaryTextHeading}`}>{item.title}</h3>
-                  <p className={`text-sm ${themeConfig.secondaryText}`}>{item.desc}</p>
-                </div>
-                <Button onClick={() => onSelectItem(item)}>Acessar</Button>
-              </article>
-            ))}
-          </div>
-          <Pagination currentPage={page} totalPages={3} onPageChange={setPage} />
+          
+          {paginatedResults.length === 0 ? (
+            <div className={`${themeConfig.surfaceBg} p-8 rounded-xl border ${themeConfig.secondaryBorder} text-center ${themeConfig.secondaryTextLight}`}>
+              Nenhum resultado encontrado para os filtros selecionados.
+            </div>
+          ) : (
+            <div className="space-y-3">
+              {paginatedResults.map(item => (
+                <article key={item.id} className={`${themeConfig.surfaceBg} p-5 rounded-xl border ${themeConfig.secondaryBorder} flex flex-col sm:flex-row sm:items-center justify-between gap-4`}>
+                  <div>
+                    <span className={`text-xs ${themeConfig.primaryText} font-semibold`}>{item.category}</span>
+                    <h3 className={`text-lg font-bold ${themeConfig.secondaryTextHeading}`}>{item.title}</h3>
+                    <p className={`text-sm ${themeConfig.secondaryText}`}>{item.desc}</p>
+                  </div>
+                  <Button onClick={() => onSelectItem(item)}>Acessar</Button>
+                </article>
+              ))}
+            </div>
+          )}
+
+          {/* Exibe a paginação somente se houver mais de 1 página */}
+          {totalPages > 1 && (
+            <Pagination currentPage={page} totalPages={totalPages} onPageChange={setPage} />
+          )}
         </section>
       </div>
     </main>
@@ -120,7 +151,7 @@ export const ItemDetailPage = ({ item = MOCK_ITEMS[0], onBack, onSelectItem }) =
   return (
     <main className="container mx-auto px-4 py-10 max-w-4xl">
       <SeoHead title={current.title} />
-      <button onClick={onBack} className={`text-sm ${themeConfig.secondaryText} hover:${themeConfig.secondaryTextHeading} mb-6 inline-flex items-center gap-2`}>
+      <button onClick={onBack} className={`text-sm ${themeConfig.secondaryText} ${themeConfig.primaryHoverText} mb-6 inline-flex items-center gap-2`}>
         <i className="fa-solid fa-arrow-left"></i> Voltar
       </button>
 
@@ -140,7 +171,7 @@ export const ItemDetailPage = ({ item = MOCK_ITEMS[0], onBack, onSelectItem }) =
         <h2 className={`text-lg font-bold ${themeConfig.secondaryTextHeading} mb-4`}>Conteúdos Relacionados</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           {MOCK_ITEMS.filter(i => i.id !== current.id).slice(0, 2).map(rel => (
-            <div key={rel.id} onClick={() => onSelectItem(rel)} className={`${themeConfig.surfaceBg} p-4 rounded-xl border ${themeConfig.secondaryBorder} cursor-pointer hover:${themeConfig.primaryBorder}`}>
+            <div key={rel.id} onClick={() => onSelectItem(rel)} className={`${themeConfig.surfaceBg} p-4 rounded-xl border ${themeConfig.secondaryBorder} cursor-pointer ${themeConfig.primaryHoverBorder} transition`}>
               <h3 className={`font-bold ${themeConfig.secondaryTextDark}`}>{rel.title}</h3>
               <p className={`text-xs ${themeConfig.secondaryTextLight} mt-1`}>{rel.desc}</p>
             </div>
